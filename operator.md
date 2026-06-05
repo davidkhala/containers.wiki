@@ -4,6 +4,8 @@ Operators are a design pattern made public in a 2016 CoreOS [blog](https://www.r
 - Previously this knowledge only resided in the minds of administrators, various combinations of shell scripts or automation software like Ansible
 
 # Operator
+[definition](https://operatorhub.io/what-is-an-operator)
+
 > The goal of an Operator is to put operational knowledge into software
 - IaC within your Kubernetes cluster
 - a Kubernetes-native application: a single object that only exposes the knobs that make sense for the application
